@@ -1,0 +1,98 @@
+/*
+  liza kharabadze — the whole site's style.
+  a page of lined notebook paper. change the values in :root to adjust everything.
+  every space is a whole number of lines (--lh) so the writing stays on the rules.
+*/
+
+:root {
+  --lh: 28px;              /* height of one ruled line */
+  --paper: #fbf9f2;
+  --ink: #1d2733;
+  --pencil: #7c8794;       /* second lines, captions, small details */
+  --rule: #cdd9e5;         /* the blue lines */
+  --margin-line: #e3a3a3;  /* the red margin line */
+  --margin-x: 52px;        /* where the margin line sits */
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; background: var(--paper); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: calc(var(--lh) * 2) 20px calc(var(--lh) * 5) calc(var(--margin-x) + 16px);
+  color: var(--ink);
+  font-family: "American Typewriter", Georgia, serif; /* american typewriter is built into iphones and macs */
+  font-size: 18px;
+  line-height: var(--lh);
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, transparent calc(var(--margin-x) - 1px), var(--margin-line) calc(var(--margin-x) - 1px), var(--margin-line) var(--margin-x), transparent var(--margin-x)),
+    repeating-linear-gradient(to bottom, transparent 0, transparent calc(var(--lh) - 6px), var(--rule) calc(var(--lh) - 6px), var(--rule) calc(var(--lh) - 5px), transparent calc(var(--lh) - 5px), transparent var(--lh));
+}
+
+h1 { margin: 0; font-size: 1.35em; font-weight: 600; line-height: var(--lh); }
+
+p, ul, figure { margin: 0 0 var(--lh); }
+h1 + p { margin-top: 0; }
+h1 .small { font-size: 0.72em; }
+h1.name { font-weight: 400; }
+
+ul { list-style: none; padding: 0; }
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.text a, p a { text-decoration: underline; text-underline-offset: 3px; }
+
+.meta { color: var(--pencil); }
+
+/* the "liza kharabadze / things / ..." line at the top of inner pages */
+.path { color: var(--pencil); margin-bottom: var(--lh); }
+.path a { text-decoration: none; }
+.path a:hover { text-decoration: underline; }
+
+/* list of things: "book  photobook" on one line */
+.rows .meta { margin-left: 0.6em; }
+
+/* buy button (disabled until the shop is set up) */
+.buy button {
+  font: inherit;
+  color: var(--pencil);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  padding: 0 0.9em;
+  line-height: calc(var(--lh) - 4px);
+  cursor: not-allowed;
+}
+.buy small { margin-left: 0.4em; font-size: 0.8em; color: var(--pencil); }
+
+/* writing */
+.text { max-width: 34em; }
+
+/* photos sit on the page like prints */
+figure { max-width: 560px; }
+img { display: block; width: 100%; height: auto; }
+figcaption { color: var(--pencil); }
+
+.video { aspect-ratio: 16 / 9; width: 100%; max-width: 560px; margin-bottom: var(--lh); }
+.video iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* a book you flip through, one spread at a time */
+.flip {
+  display: flex;
+  max-width: 900px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: pointer;
+}
+.flip::-webkit-scrollbar { display: none; }
+.flip img { flex: 0 0 100%; background: #fff; scroll-snap-align: start; aspect-ratio: 4 / 3; object-fit: contain; }
+.flip-count { margin-top: 0.4em; }
+
+@media (max-width: 600px) {
+  :root { --margin-x: 30px; }
+  body { font-size: 17px; padding-right: 16px; padding-left: calc(var(--margin-x) + 12px); }
+}

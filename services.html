@@ -4,18 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>services — liza kharabadze</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Courier+Prime&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body style="--bg:#2e7560;--fg:#fff">
 
-<p class="path"><a href="index.html">liza kharabadze</a> / services</p>
+<a class="back" href="index.html" onclick="if (document.referrer.indexOf(location.host) > -1 && history.length > 1) { history.back(); return false; }">← back</a>
+<!-- the folder tabs. each one: label, link, colour. -->
+<nav class="tabs">
+  <a class="tab" href="index.html" style="--c:#16161a;--fg:#fff;--above:#16161a">Liza Kharabadze</a>
+  <a class="tab" href="services.html" style="--c:#2e7560;--fg:#fff;--above:#16161a">services</a>
+</nav>
 
-<h1>services</h1>
-
+<main>
 <!-- one service per paragraph -->
 <p>i will draw you. (men only) $50 — for inquiries see <a href="contact.html">contact</a>. for reference see my <a href="things/book.html">book</a>.</p>
 
 <p>i will turn your guests into playing cards. (weddings, parties, etc.) — for inquiries see <a href="contact.html">contact</a>. for reference see <a href="things/cards.html">cards</a>.</p>
+</main>
 
 </body>
 </html>

@@ -4,13 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>book — liza kharabadze</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Courier+Prime&display=swap">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body style="--bg:#f2d33f;--fg:#16161a">
 
-<p class="path"><a href="../index.html">liza kharabadze</a> / <a href="../things.html">things</a> / book</p>
+<a class="back" href="../things.html" onclick="if (document.referrer.indexOf(location.host) > -1 && history.length > 1) { history.back(); return false; }">← back</a>
+<!-- the folder tabs. each one: label, link, colour. -->
+<nav class="tabs">
+  <a class="tab" href="../index.html" style="--c:#16161a;--fg:#fff;--above:#16161a">Liza Kharabadze</a>
+  <a class="tab" href="../things.html" style="--c:#e2683c;--fg:#fff;--above:#16161a">things</a>
+  <a class="tab" href="../things/book.html" style="--c:#f2d33f;--fg:#16161a;--above:#e2683c">book</a>
+</nav>
 
-<h1>book</h1>
+<main>
 <p class="meta">photobook</p>
 
 <p>A collection of men captured twice: once through a camera, once by hand.</p>
@@ -41,6 +50,7 @@
   <img src="../images/book/19.jpg" alt="" width="1440" height="1080" loading="lazy">
 </div>
 <p class="meta flip-count">1 / 19</p>
+</main>
 
 <script src="../flip.js"></script>
 

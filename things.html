@@ -4,22 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>things — liza kharabadze</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Courier+Prime&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body style="--bg:#b8467b;--fg:#fff">
 
-<p class="path"><a href="index.html">liza kharabadze</a> / things</p>
-
-<h1>things</h1>
-
-<!-- projects: newest first. copy a line to add one -->
-<ul class="rows">
-  <li><a href="things/book.html">book</a></li>
-  <li><a href="things/cards.html">cards</a></li>
-  <li><a href="https://www.youtube.com/@lizakharabadze2027">videos</a></li>
-  <li><a href="https://kinonyc.com">kino ↗</a></li>
-  <li><a href="https://www.instagram.com/flashingdudes/">sidequest</a></li>
-</ul>
+<a class="back" href="index.html" onclick="if (document.referrer.indexOf(location.host) > -1 && history.length > 1) { history.back(); return false; }">← back</a>
+<!-- the folder tabs. each one: label, link, colour. -->
+<nav class="tabs">
+  <a class="tab" href="index.html" style="--c:#16161a;--fg:#fff;--above:#16161a">Liza Kharabadze</a>
+  <a class="tab" href="things.html" style="--c:#e2683c;--fg:#fff;--above:#16161a">things</a>
+  <a class="tab" href="things/book.html" style="--c:#f2d33f;--fg:#16161a;--above:#e2683c">book</a>
+  <a class="tab" href="things/cards.html" style="--c:#d8392b;--fg:#fff;--above:#f2d33f">cards</a>
+  <a class="tab" href="https://www.youtube.com/@lizakharabadze2027" target="_blank" rel="noopener" style="--c:#4b2aa8;--fg:#fff;--above:#d8392b">videos</a>
+  <a class="tab" href="https://kinonyc.com" target="_blank" rel="noopener" style="--c:#4e2370;--fg:#fff;--above:#4b2aa8">kino ↗</a>
+  <a class="tab" href="https://www.instagram.com/flashingdudes/" target="_blank" rel="noopener" style="--c:#b8467b;--fg:#fff;--above:#4e2370">sidequest</a>
+</nav>
 
 </body>
 </html>

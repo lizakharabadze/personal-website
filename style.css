@@ -137,3 +137,9 @@ figcaption { margin-top: 0.4em; opacity: 0.65; }
   .tab { font-size: 24px; }
   .note { flex-direction: column; gap: 1em; }
 }
+
+/* interviews: questions plain, answers bold, in times new roman */
+.interview { max-width: 36em; font-family: "Times New Roman", Times, serif; font-size: 18px; line-height: 1.5; }
+.interview p { margin: 0; }
+.interview .q { margin-bottom: 0.3em; }
+.interview .a { font-weight: 700; margin-bottom: 1.4em; }
